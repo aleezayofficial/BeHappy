@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Eid Mubarak Nasheed",
+    "url": "https://example.com/audio/eid_mubarak_nasheed.mp3",
+    "duration": 120,
+    "tags": ["Eid", "Nasheed", "Celebration"]
+  },
+  {
+    "id": 2,
+    "title": "Eid Festive Tune",
+    "url": "https://example.com/audio/eid_festive_tune.mp3",
+    "duration": 90,
+    "tags": ["Eid", "Instrumental", "Joyful"]
+  },
+  {
+    "id": 3,
+    "title": "Eid Prayer Call",
+    "url": "https://example.com/audio/eid_prayer_call.mp3",
+    "duration": 60,
+    "tags": ["Eid", "Adhan", "Spiritual"]
+  }
+]
